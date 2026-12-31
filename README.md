@@ -1,4 +1,4 @@
-# Calle Mítica 3D
+# Calle Mítica
 
 Carreras y derrapes con coches míticos, en el navegador y con amigos.
 
